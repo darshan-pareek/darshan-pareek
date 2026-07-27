@@ -32,7 +32,7 @@ End-to-end EDA on country-level GDP data — cleaning, feature exploration, and 
 
 **Languages:** Python, C++
 **ML/DS:** Scikit-learn, Pandas, NumPy, feature engineering, model evaluation, ANN , CNN, RNN , Transformers
-**GenAI/Agentic:** LangChain, LangGraph, prompt engineering, Gemini API, RAG concepts
+**GenAI/Agentic:** LangChain, LangGraph, prompt engineering, Gemini API, RAG, LangSmith, MCP
 **Backend:** FastAPI, SQLite, REST API design
 **Tools:** Git, Docker (learning), Streamlit, Jupyter
 
@@ -40,10 +40,6 @@ End-to-end EDA on country-level GDP data — cleaning, feature exploration, and 
 
 ---
 
-## GitHub activity
-
-![Darshan's GitHub stats](https://github-readme-stats.vercel.app/api?username=darshan-pareek&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=darshan-pareek&layout=compact&hide_border=true)
 
 ---
 
