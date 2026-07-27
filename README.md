@@ -1,81 +1,54 @@
-# Hi, I'm Darshan Pareek 👋
+# Darshan Pareek
 
-Machine Learning & Data Science enthusiast with a strong foundation in 
-Data Structures & Algorithms (C++) and hands-on experience building 
-end-to-end ML, NLP, and LangChain-based projects.
+**AI/ML Engineer (Fresher) — Building agentic systems and ML pipelines**
 
----
-
-## 🔹 About Me
-- 🎓 Engineering student with strong problem-solving skills
-- 💻 Solved 100+ DSA problems using C++
-- 📊 Experience in Data Analysis, Machine Learning & NLP
-- 🤖 Worked with LangChain, agents, and AI-driven applications
-- 🚀 Interested in ML Engineer / Data Scientist / AI Engineer roles
+[LinkedIn](https://www.linkedin.com/in/darshan-pareek-2696061a6/) · [Resume](https://drive.google.com/file/d/1CFForxbbYngHUTr394TZf5iClT9JdyTY/view?usp=drive_link) · Jaipur, India
 
 ---
 
-## 🔹 Technical Skills
+## What I build
 
-**Programming Languages**
-- Python, C++
+I care about the gap between "works in a notebook" and "works as a service." My projects are backend-first: FastAPI serving the model, a real database behind it, and an LLM layer that's only invoked when it's actually needed — not bolted on for the sake of a buzzword.
 
-**Data Science & Machine Learning**
-- Pandas, NumPy
-- Scikit-learn
-- Data Cleaning & EDA
-- Regression, Classification, Clustering
-- Model Evaluation & Feature Engineering
+**[Agentic AI Research Assistant](https://github.com/darshan-pareek/Agentic-AI-Research-Assistant)**
+Three-agent LangGraph pipeline (Research → Answer → Critic) with a real conditional self-correction loop — the Critic scores each draft and routes back to the Answer agent until it clears a threshold or hits a revision cap. Exposed via both a FastAPI service and a Streamlit UI, backed by live Tavily search.
+`LangGraph` `LangChain` `Gemini` `FastAPI` `Streamlit`
 
-**NLP & AI**
-- Text Preprocessing (NLTK)
-- Resume Parsing & Screening
-- LangChain (Chains, Agents, Prompt Engineering)
+**[AI Resume Screening System](https://github.com/darshan-pareek/AI-Resume-Screening-System-)**
+Two-pass hybrid filtering funnel: a local TF-IDF + Random Forest classifier does high-throughput first-pass screening (79.31% accuracy, benchmarked against SVC/LogReg/Naive Bayes), then Gemini generates deep-dive match reports only for candidates who clear the first pass. SQLite-backed, served through FastAPI, with a Streamlit recruiter dashboard on top.
+`Scikit-learn` `FastAPI` `LangChain` `SQLite`
 
-**Tools & Platforms**
-- Git & GitHub
-- Jupyter Notebook
-- Streamlit (basic)
-- VS Code
+**[GDP Analysis Dashboard](https://github.com/darshan-pareek/GDP_Analysis_Dashboard)**
+End-to-end EDA on country-level GDP data — cleaning, feature exploration, and visualization built to be reproducible, not just a one-off notebook.
+`Pandas` `Matplotlib` `EDA`
+
+**DSA in C++**
+100+ problems across arrays, linked lists, stacks/queues, recursion, DP, and graphs, with a focus on complexity trade-offs, not just "got it passing."
+`C++` `Data Structures & Algorithms`
 
 ---
 
-## 🔹 Featured Projects
+## Stack
 
-### 📌 Resume Screening System
-- NLP-based resume classification & screening
-- Text preprocessing, lemmatization, POS tagging
-- Machine learning model for resume categorization
-- Technologies: Python, NLP, Scikit-learn, LangChain
+**Languages:** Python, C++
+**ML/DS:** Scikit-learn, Pandas, NumPy, feature engineering, model evaluation, ANN , CNN, RNN , Transformers
+**GenAI/Agentic:** LangChain, LangGraph, prompt engineering, Gemini API, RAG concepts
+**Backend:** FastAPI, SQLite, REST API design
+**Tools:** Git, Docker (learning), Streamlit, Jupyter
 
-### 📌 Titanic Survival Prediction
-- End-to-end ML classification project
-- Data preprocessing, feature engineering
-- Model evaluation using accuracy & precision
-
-### 📌 Data Science Projects
-- GDP by Country analysis
-- Exploratory Data Analysis with visualizations
-- Real-world datasets using Pandas & Matplotlib
-
-### 📌 DSA in C++
-- Solved 100+ problems
-- Topics: Arrays, Strings, Linked List, Stack, Queue, Recursion, DP, Graphs
-- Focus on optimized solutions & edge cases
+**Currently learning:** ML pipeline deployment, agentic system evaluation/observability, Docker + basic CI/CD
 
 ---
 
-## 🔹 What I'm Currently Learning
-- Advanced Machine Learning concepts
-- LangChain & Agentic AI systems
-- Model deployment & ML pipelines
+## GitHub activity
+
+![Darshan's GitHub stats](https://github-readme-stats.vercel.app/api?username=darshan-pareek&show_icons=true&theme=default&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=darshan-pareek&layout=compact&hide_border=true)
 
 ---
 
-## 📫 Connect With Me
-- GitHub: https://github.com/darshan-pareek
-- LinkedIn: https://www.linkedin.com/in/darshan-pareek-2696061a6/
+## Let's talk
 
----
+Open to AI/ML Engineer, GenAI, and Data Science internship/entry-level roles — Jaipur, Pune, or remote.
 
-⭐ Feel free to explore my repositories and projects!
+📫 [LinkedIn](https://www.linkedin.com/in/darshan-pareek-2696061a6/) · 💻 [GitHub](https://github.com/darshan-pareek)
